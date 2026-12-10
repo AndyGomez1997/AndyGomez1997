@@ -32,6 +32,20 @@
 
 <br>
 
+<!-- Official Website Preview -->
+<h3 align="center">Official Website:</h3>
+<div align="center">
+  <a href="https://core-8-labs.vercel.app/" target="_blank">
+    <img src="https://api.microlink.io/?url=https%3A%2F%2Fcore-8-labs.vercel.app%2F&screenshot=true&meta=false&embed=screenshot.url" alt="Core 8 Labs Preview" width="600" style="border-radius: 10px; border: 1px solid #30363d;" />
+  </a>
+  <br><br>
+  <a href="https://core-8-labs.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Official%20Web-core--8--labs.vercel.app-0e75b6?style=for-the-badge" alt="Official Web Core 8 Labs" />
+  </a>
+</div>
+
+<br>
+
 <!-- Featured AI & Bots Focus -->
 <h3 align="center">What I Build:</h3>
 <p align="center">
